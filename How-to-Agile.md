@@ -3,9 +3,9 @@ Three important events:
 2. daily stand-up: post on discussion 
 3. last day of sprint: review what happen 
 
-June: dig into this years CVPR.
-July - August: start working on a novel experiment.
-September - November: finalise experiments and results. 
+June: dig into this years CVPR.<br/>
+July - August: start working on a novel experiment.<br/>
+September - November: finalise experiments and results. <br/>
 
 Dead line: 
 Mid November-2023
