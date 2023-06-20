@@ -1,10 +1,9 @@
 ## Area for research: 
 1. CLIP in point-cloud/3D. 
 2. Open-Vocabulary Object Detection (OVD)
-3. effecent CLIP training (better use of computation or data)
-<br/>
+3. efficient CLIP training (better use of computation or data)
+4. applying CLIP models in narrow fields; such as Human Object Interaction detection, crowd counting...etc 
 ## Papers from [CVPR2023](https://cvpr2023.thecvf.com/Conferences/2023/AcceptedPapers): 
-<br/>
 (might missed some papers)
 | Title      | 
 | ----------- |
