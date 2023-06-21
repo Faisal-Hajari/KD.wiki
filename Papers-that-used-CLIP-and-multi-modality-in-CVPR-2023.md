@@ -16,13 +16,14 @@
 |Title | Description | Code |
 | ----------- | ----------- | ----------- |
 |[Learning to Name Classes for Vision and Language Models](https://openaccess.thecvf.com/content/CVPR2023/papers/Parisot_Learning_To_Name_Classes_for_Vision_and_Language_Models_CVPR_2023_paper.pdf)| created a learnable token embedding for the class names in otherwise frozen clip model, reduce the need for prompt engineering| NA| 
-|[Multimodality Helps Unimodality: Cross-Modal Few-Shot Learning with Multimodal Models](https://openaccess.thecvf.com/content/CVPR2023/papers/Lin_Multimodality_Helps_Unimodality_Cross-Modal_Few-Shot_Learning_With_Multimodal_Models_CVPR_2023_paper.pdf)| when fine-tuning the model with linear classifier it is useful to train it from multi modality| NA
+|[Multimodality Helps Unimodality: Cross-Modal Few-Shot Learning with Multimodal Models](https://openaccess.thecvf.com/content/CVPR2023/papers/Lin_Multimodality_Helps_Unimodality_Cross-Modal_Few-Shot_Learning_With_Multimodal_Models_CVPR_2023_paper.pdf)| when fine-tuning the model with linear classifier it is useful to train it from multi modality| NA|
+|[MaPLe: Multi-modal Prompt Learning](https://openaccess.thecvf.com/content/CVPR2023/papers/Khattak_MaPLe_Multi-Modal_Prompt_Learning_CVPR_2023_paper.pdf)| learnable prompts on both the image and text branches, image prompt are derived from a linear layer that takes the text prompt as input| [code](https://github.com/muzairkhattak/multimodal-prompt-learning)|
 
 ## CLIP in video: 
 |Title | Description | Code |
 | ----------- | ----------- | ----------- |
-|[Fine-Tuned CLIP Models Are Efficient Video Learners](https://openaccess.thecvf.com/content/CVPR2023/papers/Rasheed_Fine-Tuned_CLIP_Models_Are_Efficient_Video_Learners_CVPR_2023_paper.pdf)|...|...| 
-|[Vita-CLIP: Video and text adaptive CLIP via Multimodal Prompting](https://arxiv.org/abs/2304.03307)|...|...| 
+|[Fine-Tuned CLIP Models Are Efficient Video Learners](https://openaccess.thecvf.com/content/CVPR2023/papers/Rasheed_Fine-Tuned_CLIP_Models_Are_Efficient_Video_Learners_CVPR_2023_paper.pdf)|...|[code](https://github.com/muzairkhattak/ViFi-CLIP)| 
+|[Vita-CLIP: Video and text adaptive CLIP via Multimodal Prompting](https://arxiv.org/abs/2304.03307)|...|[code](https://github.com/TalalWasim/Vita-CLIP)| 
 
 ## Crowd Counting: 
 |Title | Description | Code |
@@ -45,7 +46,7 @@
 ## 3D and Point-cloud: 
 |Title | Description | Code |
 | ----------- | ----------- | ----------- |
-|[CLIP2: Contrastive Language-Image-Point Pretraining From Real-World Point Cloud Data](https://openaccess.thecvf.com/content/CVPR2023/papers/Zeng_CLIP2_Contrastive_Language-Image-Point_Pretraining_From_Real-World_Point_Cloud_Data_CVPR_2023_paper.pdf)|
+|[CLIP2: Contrastive Language-Image-Point Pretraining From Real-World Point Cloud Data](https://openaccess.thecvf.com/content/CVPR2023/papers/Zeng_CLIP2_Contrastive_Language-Image-Point_Pretraining_From_Real-World_Point_Cloud_Data_CVPR_2023_paper.pdf)|...|...|
 
 ## Detection:  
 |Title | Description | Code |
