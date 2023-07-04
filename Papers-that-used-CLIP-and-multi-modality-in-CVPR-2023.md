@@ -22,13 +22,13 @@
 ## CLIP in video: 
 |Title | Description | Code |
 | ----------- | ----------- | ----------- |
-|[Fine-Tuned CLIP Models Are Efficient Video Learners](https://openaccess.thecvf.com/content/CVPR2023/papers/Rasheed_Fine-Tuned_CLIP_Models_Are_Efficient_Video_Learners_CVPR_2023_paper.pdf)|...|[code](https://github.com/muzairkhattak/ViFi-CLIP)| 
-|[Vita-CLIP: Video and text adaptive CLIP via Multimodal Prompting](https://arxiv.org/abs/2304.03307)|...|[code](https://github.com/TalalWasim/Vita-CLIP)| 
+|[Fine-Tuned CLIP Models Are Efficient Video Learners](https://openaccess.thecvf.com/content/CVPR2023/papers/Rasheed_Fine-Tuned_CLIP_Models_Are_Efficient_Video_Learners_CVPR_2023_paper.pdf)|Adapts clip for videos. Claims that frame level clip embeddings from the videos though processed independently can still show temporal dependencies. Claims that instead of devising certain specific modules to address the temporal dependency in videos, simply fine-tuning ViFiCLIP can generalise to good performance. They do temporal pooling meaning pool embeddings from T frames and use that embedding in the contrastive learning process. This is probably why the embeddings are consistent with image based CLIP.|[code](https://github.com/muzairkhattak/ViFi-CLIP)| 
+|[Vita-CLIP: Video and text adaptive CLIP via Multimodal Prompting](https://arxiv.org/abs/2304.03307)|Performs prompt learning on the video data to better fine tune image based CLIP model for videos. Same authors as of ViFi CLIP (above) Need to look into how the prompts are actually learned.|[code](https://github.com/TalalWasim/Vita-CLIP)| 
 
 ## Crowd Counting: 
 |Title | Description | Code |
 | ----------- | ----------- | ----------- |
-|[CrowdCLIP: Unsupervised Crowd Counting via Vision-Language Model ](https://openaccess.thecvf.com/content/CVPR2023/papers/Liang_CrowdCLIP_Unsupervised_Crowd_Counting_via_Vision-Language_Model_CVPR_2023_paper.pdf)|...|[code](https://github.com/dk-liang/CrowdCLIP)|
+|[CrowdCLIP: Unsupervised Crowd Counting via Vision-Language Model ](https://openaccess.thecvf.com/content/CVPR2023/papers/Liang_CrowdCLIP_Unsupervised_Crowd_Counting_via_Vision-Language_Model_CVPR_2023_paper.pdf)|crowd counting with clip. fine-tune clip for the counting task using ranking loss. Does not use labels of people counts as ground truth for training. uses a sequential prompting setting to filter parts that only contain people heads for counting|[code](https://github.com/dk-liang/CrowdCLIP)|
 
 ## Generative: 
 |Title | Description | Code |
