@@ -11,6 +11,7 @@
 | ----------- | ----------- | ----------- |
 |[DisCo-CLIP: A Distributed Contrastive Loss for Memory Efficient CLIP Training](https://arxiv.org/abs/2304.08480)| Reducing memory consumption through decomposing the gradient| [code](https://github.com/IDEA-Research/DisCo-CLIP) 
 |[Scaling Language-Image Pre-training via Masking](https://openaccess.thecvf.com/content/CVPR2023/papers/Li_Scaling_Language-Image_Pre-Training_via_Masking_CVPR_2023_paper.pdf)| by adding masked image modelling to the image branch of clip it improved speed, memory, and performance| [code](https://github.com/facebookresearch/flip) |
+|[Non-Contrastive Learning Meets Language-Image Pre-Training](https://openaccess.thecvf.com/content/CVPR2023/papers/Zhou_Non-Contrastive_Learning_Meets_Language-Image_Pre-Training_CVPR_2023_paper.pdf)| added the loss introduced in SwAv (based on cluster assignment agreement) in addition to the contrastive loss of CLIP. interestingly, if non-Contrastive loss is used alone the zero-shot performance is bad but when used with contrastive loss (0.7*swav + 0.3*contrastive) it over perform the contrastive loss. Additionally, it helped the need for data (trained on 35-million only) and small batch size (4096 combared to 32K)|[code](https://github.com/shallowtoil/xclip)
 
 ## Finetuning CLIP models: 
 |Title | Description | Code |
