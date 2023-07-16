@@ -11,3 +11,6 @@ There's many prompt tuning strategies used and introduced in CVPR this year and 
 
 ## Can LLMs See ?
 we can use a frozen LMM to interact with images, we embed the image into the text-embedding space. what would the performance be ? we try to embed the text and images into the same space, and then use the image encoder. but can we use LLMs ? 
+
+## adding a positive  ?
+generate new data for both modality (text, and image) and then use the generated examples as additional positives for each text and image. []() 
