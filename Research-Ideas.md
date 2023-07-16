@@ -14,3 +14,7 @@ we can use a frozen LMM to interact with images, we embed the image into the tex
 
 ## adding a positive  ?
 generate new data for both modality (text, and image) and then use the generated examples as additional positives for each text and image. []() 
+
+## using cv tircks 
+converting the textual input into a an RGB image and then train it with the latest feature extractions methods and maybe change the loss function?
+
